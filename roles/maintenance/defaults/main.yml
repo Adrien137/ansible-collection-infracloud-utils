@@ -1,0 +1,25 @@
+---
+# ----------------------------------------------------------
+# Variables par défaut du rôle maintenance
+# ----------------------------------------------------------
+
+entreprise_nom: "InfraCloud"
+environnement: "Production"
+contact_admin: "admin@infracloud.local"
+activer_motd: true
+
+paquets_communs:
+  - vim
+  - curl
+  - htop
+  - tree
+  - wget
+
+paquets_ubuntu:
+  - unattended-upgrades
+  - net-tools 
+  - software-properties-common
+
+paquets_rocky:
+  - epel-release
+  - net-tools 
